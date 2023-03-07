@@ -11,10 +11,10 @@
       pip install django
       pip install djangorestframework
       pip install pygments
-### starting a project
+###  starting a project
 django-admin startproject my_projetc
 cd my_project
-### Create an app that we'll use to create a simple Web API.
+###  Create an app that we'll use to create a simple Web API.
     python manage.py startapp snippets
 
 ### We'll need to add our new snippets app and the rest_framework app to INSTALLED_APPS. Let's edit the my_project/settings.py file:
@@ -24,7 +24,7 @@ INSTALLED_APPS = [
     'snippets',
 ]
 
-##Creating a model to work with
+### Creating a model to work with
 
 from django.db import models
 from pygments.lexers import get_all_lexers
