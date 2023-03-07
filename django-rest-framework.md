@@ -1,4 +1,4 @@
-# Les étapes pour créer une app django rest framework.
+## Les étapes pour créer une app django rest framework.
 ####  Create the project directory
     mkdir tutorial
     cd tutorial
@@ -10,6 +10,6 @@
 ### install package requirements.
       pip install django
       pip install djangorestframework
-     pip install pygments
+      pip install pygments
 
 
